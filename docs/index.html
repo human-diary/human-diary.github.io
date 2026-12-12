@@ -1,4 +1,11 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="google-site-verification" content="6OWOSPkD1HUSBJ8Xx4SwI5lByqpF_Ckn4drdjHsUvrg" /><meta name="yandex-verification" content="d154146032a7aecc" /><meta name="google-site-verification" content="9rAf7_omMeyP1XqGIoFgTX0DOnYGTHvO2_PSX4IhKGs" /><meta name="yandex-verification" content="cbf26b40b8340369" /><link rel="canonical" href="https://human-diary.github.io/"><meta property="og:url" content="https://human-diary.github.io/"><meta property="og:image" content="https://human-diary.github.io/cover.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"humandiary","url":"https://human-diary.github.io/","inLanguage":["ru","en"]}</script><title>humandiary</title>
+<!doctype html><html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="9rAf7_omMeyP1XqGIoFgTX0DOnYGTHvO2_PSX4IhKGs" />
+<meta name="yandex-verification" content="cbf26b40b8340369" />
+<meta name="google-site-verification" content="6OWOSPkD1HUSBJ8Xx4SwI5lByqpF_Ckn4drdjHsUvrg" />
+<meta name="yandex-verification" content="d154146032a7aecc" />
+<meta name=viewport content="width=device-width,initial-scale=1"><link rel="canonical" href="https://human-diary.github.io/"><meta property="og:url" content="https://human-diary.github.io/"><meta property="og:image" content="https://human-diary.github.io/cover.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"humandiary","url":"https://human-diary.github.io/","inLanguage":["ru","en"]}</script><title>humandiary</title>
 <meta name="description" content="Анонимный онлайн-дневник и истории людей со всего мира. Расскажи о своём дне, сохрани личную запись или открой архив по датам и странам.">
 <meta property="og:type" content="website"><meta property="og:title" content="humandiary"><meta property="og:description" content="Один день, тысячи разных историй. Поделись своей анонимно или сохрани её для себя.">
 <meta name="twitter:card" content="summary_large_image">
@@ -66,6 +73,8 @@ article:focus{outline:2px solid var(--rust);outline-offset:3px}
 @media(max-width:420px){nav{gap:3vw;font-size:13px}header .tools{gap:8px}}
 @media(max-width:350px){.brand{font-size:21px}header .tools{gap:5px}}
 </style>
+</head>
+<body>
 <header><a class=brand href="#">humandiary</a><nav><a href="#" id=home>Сегодня</a><a href="#archive" id=archive>Архив</a><a id="mine" href="#mine">Мой дневник</a><a href="#about">О проекте</a></nav><div class=tools><button aria-label="Чья-то жизнь" onclick="randomStory()"><i data-lucide=shuffle></i>Чья-то жизнь</button><button id=bell hidden><i data-lucide=bell></i><span id=badge hidden></span></button><button id=language lang=en aria-label="Switch to English">EN</button><button aria-label="Сменить тему" id=theme></button></div></header>
 <div class=hero><section><div class=date id=stamp></div><h1>Ещё один день<br>человечества.</h1><label for=story>Что сегодня произошло в твоей жизни?</label>
 <form id=writer><textarea id=story required maxlength=3000 placeholder="Сегодня я..."></textarea><label id=privacy><input type=checkbox id=personal>Только для меня</label><div id=options hidden></div><div class=tools><button type=button id=expand aria-label="Страна и настроение"><i data-lucide=smile></i><i data-lucide=chevron-down></i></button><small id=count>0 / 3000</small><button class=primary id=submit><i data-lucide=feather></i>Оставить свою историю</button></div><div id=status role=status></div></form>
@@ -625,4 +634,5 @@ const previous=JSON.parse(sessionStorage.viewState||'null');delete sessionStorag
 if(previous){[cf,mf,$('extras').open]=previous;$('options').hidden=!previous[3]}
 api().then(rows=>{data=[...rows.filter(o=>!removed.has(o.id)),...data.filter(o=>!rows.some(r=>r.id==o.id))];if(location.hash!='#mine')render();if(previous)requestAnimationFrame(()=>scrollTo(0,previous[4]))}).catch(()=>$('status').textContent=tr('Не удалось загрузить истории. Обновите страницу.'))
 window.addEventListener('storage',e=>{if(!e.key||e.key==='user'||e.key==='sessionChange')location.reload()})
-</script></html>
+</script></body>
+</html>

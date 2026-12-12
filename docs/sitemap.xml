@@ -1,1 +1,26 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://human-diary.github.io/</loc></url><url><loc>https://human-diary.github.io/guide/</loc></url><url><loc>https://human-diary.github.io/guide/en/</loc></url><url><loc>https://human-diary.github.io/prompts/</loc></url><url><loc>https://human-diary.github.io/prompts/en/</loc></url><url><loc>https://human-diary.github.io/privacy/</loc></url><url><loc>https://human-diary.github.io/privacy/en/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://human-diary.github.io/</loc></url>
+<url><loc>https://human-diary.github.io/guide/</loc></url>
+<url><loc>https://human-diary.github.io/prompts/</loc></url>
+<url><loc>https://human-diary.github.io/anonymous-diary/</loc></url>
+<url><loc>https://human-diary.github.io/emotions/</loc></url>
+<url><loc>https://human-diary.github.io/gratitude/</loc></url>
+<url><loc>https://human-diary.github.io/vent/</loc></url>
+<url><loc>https://human-diary.github.io/share/</loc></url>
+<url><loc>https://human-diary.github.io/stories/</loc></url>
+<url><loc>https://human-diary.github.io/privacy/</loc></url>
+<url><loc>https://human-diary.github.io/about/</loc></url>
+<url><loc>https://human-diary.github.io/topics/</loc></url>
+<url><loc>https://human-diary.github.io/guide/en/</loc></url>
+<url><loc>https://human-diary.github.io/prompts/en/</loc></url>
+<url><loc>https://human-diary.github.io/anonymous-diary/en/</loc></url>
+<url><loc>https://human-diary.github.io/emotions/en/</loc></url>
+<url><loc>https://human-diary.github.io/gratitude/en/</loc></url>
+<url><loc>https://human-diary.github.io/vent/en/</loc></url>
+<url><loc>https://human-diary.github.io/share/en/</loc></url>
+<url><loc>https://human-diary.github.io/stories/en/</loc></url>
+<url><loc>https://human-diary.github.io/privacy/en/</loc></url>
+<url><loc>https://human-diary.github.io/about/en/</loc></url>
+<url><loc>https://human-diary.github.io/en/</loc></url>
+</urlset>

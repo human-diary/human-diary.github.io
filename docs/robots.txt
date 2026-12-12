@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://human-diary.github.io/sitemap.xml
